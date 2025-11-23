@@ -1,0 +1,239 @@
+/* Archivo CSS (styles.css) */
+/* 1) Fuentes: */
+:root {
+    --font-body: "Quicksand", sans-serif;
+    --font-heading: "Nunito", sans-serif;
+}
+
+/* 2) Colores: */
+:root {
+    --color-primary: #843a2f;
+    /* ← PRIMARIO */
+    --color-secondary: #D57A2F;
+    /* ← SECUNDARIO  */
+    --color-bg: #FCF8F2;
+    /* ← FONDO */
+    --color-text: #0F172A;
+    /* ← TEXTO (ajusta si tu fondo es oscuro) */
+    --color-bg-2: #fff6ea;
+    /* ← OPCIONAL: Puedes elegir un segundo color de fondo para usar en otras secciones. */
+    --color-text-2: #0F172A;
+    /* ← OPCIONAL: Puedes elegir un segundo color de texto para usar con el segundo color de fondo. */
+}
+
+/* 3) Reseteo básico y tipografía global */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+/* Agrega estilos al body*/
+
+body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+/* Títulos usan la fuente de encabezados */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    line-height: 1.2;
+    margin: 0 0 0.5em;
+}
+
+/* 4)Header */
+header {
+    background-color: var(--color-primary);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+}
+
+/* --- Logo y nombre --- */
+.contenedor-logo {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+}
+
+.logo-container h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+/* --- Barra de navegación --- */
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* 5) Acerca de mí */
+/* --- Contenedor general (igual para cada Section)--- */
+.contenedor-section {
+    background-color: var(--color-bg);
+    border: 6px solid var(--color-primary);
+    border-radius: 25px;
+    padding: 40px;
+    margin: 50px auto;
+    max-width: 1100px;
+}
+
+/* --- Título e icóno --- */
+.titulo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+/* --- Línea bajo el título (para cada Section) --- */
+.linea {
+    margin: 15px 0 40px 0;
+    border: none;
+    border-top: 2px solid #000;
+}
+
+/* --- Contenido lado a lado --- */
+.acerca-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- Foto de perfil --- */
+.acerca-foto {
+    width: 350px;
+    border-radius: 20px;
+}
+
+/* --- Caja de texto (para cada Section) --- */
+.text-box {
+    background-color: var(--color-bg-2);
+    /* durazno */
+    border: 4px solid var(--color-secondary);
+    /* borde naranja */
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 600px;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+
+/* 6) Mis hobbies */
+/* --- GRID DE TARJETAS --- */
+.hobbies-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* --- TARJETA INDIVIDUAL --- */
+.hobby-card {
+    background-color: var(--color-bg-2);
+    border: 4px solid var(--color-secondary);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+/* --- ÍCONOS --- */
+.hobby-icon {
+    width: 45px;
+    margin-bottom: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* 7) Mis influencias */
+/* --- subtítulo --- */
+.subtitulo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.subtitulo h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.subtitulo img {
+    margin-bottom: 15px;
+}
+
+/* --- Contenido --- */
+.influencias-content {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.influencias-content img {
+    border-radius: 20px;
+}
+
+.influencias-content:not(:last-child) {
+    margin-bottom: 50px;
+}
+
+
+/* 8) Pie de página */
+footer {
+    text-align: center;
+    background: var(--color-primary);
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.footer-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
